@@ -1,0 +1,6 @@
+name: %name
+description: Briefly explain what '%name' does
+version: v1.0.0
+
+target: js
+klar: %klarVersion

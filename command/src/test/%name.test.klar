@@ -1,0 +1,23 @@
+import klar.test.{expect, subTest}
+import %name
+
+// This file tests the library src/%name. Go to cmd/%name/%name.test.klar for
+// the command's test.
+
+// `greet()` should say hello
+public func testGreet() {
+    subTest('normal', func {
+        normalGreeting := %name.greet('John')
+        expect(normalGreeting == 'Hello John!')
+    })
+
+    subTest('long', func {
+        longGreeting := %name.greet('Jane', long: true)
+        // TODO: Look inside the greet() function to find the mistake.
+        // Then, update the condition below so the test passes.
+        expect(longGreeting == 'Hi Jane! My name is %name.')
+    })
+}
+
+// As you add more functions to the '%name' module, add tests here.
+// When creating a new module, add a new test file in this folder.

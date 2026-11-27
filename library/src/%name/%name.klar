@@ -1,0 +1,7 @@
+/// Add documentation for '%name' here so users know what the module does.
+
+// Returns the sum of 2 numbers.
+public func sum(a, b: Int) -> Int = a + b
+
+// Divides `a` by `b`. Returns an error if `b` is `0`.
+public func divide(a, b: Int) -> Result<Int> = TODO()

@@ -1,0 +1,3 @@
+/// Add documentation for '%name' here so users know what the command does.
+
+print('Hello, world!')
