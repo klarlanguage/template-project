@@ -1,7 +1,7 @@
 import klar.test.{expect, subTest}
 import %name
 
-// This file tests the library src/%name. Go to cmd/%name/%name.test.klar for
+// This file tests the library src/%name. Go to cmd/%cmdName/%name.test.klar for
 // the command's test.
 
 // `greet()` should say hello
@@ -15,7 +15,7 @@ public func testGreet() {
         longGreeting := %name.greet('Jane', long: true)
         // TODO: Look inside the greet() function to find the mistake.
         // Then, update the condition below so the test passes.
-        expect(longGreeting == 'Hi Jane! My name is %name.')
+        expect(longGreeting == 'Hi Jane! from %name!')
     })
 }
 

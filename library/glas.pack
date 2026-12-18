@@ -1,5 +1,5 @@
-name: %name
-description: Briefly explain what '%name' does
+name: %packageName
+description: Briefly explain what '%packageName' does
 version: v1.0.0
 
 target: js

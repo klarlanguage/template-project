@@ -1,0 +1,3 @@
+/// Add documentation for '%cmdName' here so users know what the command does.
+
+print('Hello, world!')

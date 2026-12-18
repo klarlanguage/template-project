@@ -1,4 +1,4 @@
-# %name
+# %packageName
 
 Explain what your command does and what it does.
 

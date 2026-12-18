@@ -1,16 +1,16 @@
 // This module contains anything you want your command %name to use, that
 // you also want to export as a related library.
-// The main command can be found in '../../cmd/%name/main.klar'.
+// The main command can be found in '../../cmd/%cmdName/main.klar'.
 
 /// Add documentation for '%name' here so users know what the module does.
 
-// The name used to greet others.
-public MY_NAME := "%name"
+// The name of this package, included in long greetings.
+public PKG_NAME := "%packageName"
 
-// Says hello to `name`. If `long` is `true`, it also introduces me.
+// Says hello to `name`. If `long` is `true`, it also includes this package's name.
 public func greet(name: String, long long: Bool = false) -> String {
     when long {
         false -> return "Hello {name}!"
-        true -> return "Hello {name}! My name is {MY_NAME}."
+        true -> return "Hello {name} from {PKG_NAME}!"
     }
 }
