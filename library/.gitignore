@@ -1,0 +1,8 @@
+# Project cache
+.klar/
+
+# Build output
+dist/
+
+# JavaScript
+node_modules
